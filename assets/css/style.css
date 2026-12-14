@@ -110,7 +110,7 @@ nav a:not(.nav-contact):hover,
   inset: 0;
   background:
     linear-gradient(90deg, rgba(17, 29, 25, 0.82), rgba(17, 29, 25, 0.2)),
-    url('../images/new_hero_img.jpeg') center 68% / cover no-repeat;
+    url('../images/nhi.jpeg') center 68% / cover no-repeat;
 }
 .hero-content {
   position: relative;
