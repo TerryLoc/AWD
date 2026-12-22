@@ -63,13 +63,14 @@ section {
   background: #14221e;
 }
 .brand {
-  font-size: 1.15rem;
-  font-weight: 700;
+  display: block;
+  line-height: 0;
 }
-.brand span {
-  font-size: 0.75rem;
-  font-weight: 400;
-  opacity: 0.8;
+.brand-logo {
+  display: block;
+  width: 65px;
+  height: 65px;
+  object-fit: contain;
 }
 nav {
   display: flex;
@@ -461,6 +462,7 @@ h2 em {
 }
 footer {
   display: flex;
+  align-items: center;
   justify-content: space-between;
   gap: 1rem;
   flex-wrap: wrap;
@@ -469,6 +471,16 @@ footer {
   color: #d3ded5;
   font-size: 0.75rem;
 }
+.footer-brand {
+  display: block;
+  line-height: 0;
+}
+.footer-brand img {
+  display: block;
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+}
 footer a:hover {
   text-decoration: underline;
 }
@@ -476,9 +488,9 @@ footer a:hover {
   .site-header {
     padding: 1.1rem 5%;
   }
-  .brand span {
-    display: block;
-    font-size: 0.65rem;
+  .brand-logo {
+    width: 48px;
+    height: 48px;
   }
   .menu-toggle {
     display: flex;
